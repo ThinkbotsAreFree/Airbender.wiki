@@ -209,35 +209,28 @@
 `(1 2 3 4 5 6) (4 >) filter print` would print `(1 2 3)`.
 
 ## first
-**syntax_** `elem1 first`
+**syntax_** `struct1 first`
 
 **description_** yields the first element of the body of `elem1`.
 
 `a(b c d) first print` would print `b`.
 
 ## fresh-yin
+**syntax_** `fresh-yin`
 
-**syntax_**
-
-**description_**
-
-
+**description_** save the current data stack, and replace it with a new empty data stack.
 
 ## head
+**syntax_** `struct1 head`
 
-**syntax_**
+**description_** yields the head of `struct1`.
 
-**description_**
-
-
+`a(b) head print`  would print `a`.
 
 ## hole
+**syntax_** `hole`
 
-**syntax_**
-
-**description_**
-
-
+**description_** yields an empty element.
 
 ## if
 
