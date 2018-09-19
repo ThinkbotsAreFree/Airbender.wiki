@@ -138,6 +138,12 @@ Asks a yes/no question to the user. Yields `true` for "yes" or `false` for no.
 `[Is everything ok?] confirm print` would print `Is everything ok? (y/n)`, and wait for the user to press Y or N. Then it would print `true` or `false`, depending on the user's choice.
 
 ### construct
+`num1 elem1 construct`
+
+Builds a head/body structure based on the head `elem1` and the number `num1` of elements to include in the body.
+
+`a b c 3 x construct print` would print `x(a b c)`.
+
 ### depth
 ### discard
 ### do
