@@ -112,8 +112,25 @@ Removes the first element from the body of `struct1`.
 `a(b c d) butfirst print` would print `a(c d)`.
 
 ### butlast
+`struct1 butlast`
+
+Removes the last element from the body of `struct1`.
+
+`a(b c d) butlast print` would print `a(b c)`.
+
 ### butnth
+`struct1 num1 butnth`
+
+Removes the nth element from the body of `struct1`.
+
+`a(b c d) 2 butnth print` would print `a(b d)`.
+
 ### cls
+`cls`
+
+Clears the terminal's screen.
+
+
 ### confirm
 ### construct
 ### depth
