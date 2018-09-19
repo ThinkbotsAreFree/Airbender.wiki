@@ -130,9 +130,13 @@ Removes the nth element from the body of `struct1`.
 
 Clears the terminal's screen.
 
-
-
 ### confirm
+`text1 confirm`
+
+Asks a yes/no question to the user. Yields `true` for "yes" or `false` for no.
+
+`[Is everything ok?] confirm print` would print `Is everything ok? (y/n)`, and wait for the user to press Y or N. Then it would print `true` or `false`, depending on the user's choice.
+
 ### construct
 ### depth
 ### discard
