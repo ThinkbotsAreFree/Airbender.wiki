@@ -1,14 +1,10 @@
 
-***
-
 ## +
 **syntax_** `num2 num1 +`
 
 **description_** sums `num1` and `num2`.
 
 `2 3 + print` would print `5`.
-
-***
 
 ## -
 **syntax_** `num2 num1 -`.
@@ -158,28 +154,25 @@
 `a b c 3 x construct print` would print `x(a b c)`.
 
 ## depth
+**syntax_** `elem1 depth`
 
-**syntax_**
+**description_** yields the depth of `elem1`.
 
-**description_**
-
-
+`a(b)(c) depth print` would print `2`.
 
 ## discard
+**syntax_** `elem1 discard`
 
-**syntax_**
+**description_** pops1 `elem1` and does nothing.
 
-**description_**
-
-
+`a b discard print` would print `a`.
 
 ## do
+**syntax_** `prog1 do`
 
-**syntax_**
+**description_** executes `prog1`.
 
-**description_**
-
-
+`(ok print) do` would print `ok`.
 
 ## do-in
 
