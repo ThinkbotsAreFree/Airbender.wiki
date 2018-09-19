@@ -3,7 +3,7 @@
 
 **description_** sums `num1` and `num2`.
 
-**example**_ `2 3 + print` would print `5`.
+`2 3 + print` would print `5`.
 
 ### -
 **syntax_** `num2 num1 -`.
