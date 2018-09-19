@@ -49,10 +49,30 @@ Yields `true` if `op1` is the same as `op2`. Yields `false` otherwise.
 Yields `true` if `op1` is not the same as `op2`. Yields `false` otherwise.
 
 ### &
+`bool2 bool1 <>`
+
+Yields `true` if both `bool1` and `bool2` are true. Yields `false` otherwise.
+
 ### |
+`bool2 bool1 <>`
+
+Yields `true` if either `bool1` or `bool2` is true. Yields `false` otherwise.
+
 ### !
+`bool1 <>`
+
+Yields `true` if `bool1` is false. Yields `false` otherwise.
+
 ### ..
+`elem1 ..`
+
+Duplicates the `element` on top of the stack.
+
 ### append
+`struct1 elem1 append`
+
+Inserts `elem1` at the end of the body of `struct1`.
+
 ### apply
 ### beep
 ### bend
