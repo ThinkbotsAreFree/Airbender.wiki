@@ -204,17 +204,16 @@
 ## filter
 **syntax_** `list1 prog1 filter`
 
-**description_** applies `prog1` to every element of `list1`, and keep only elements for which `prog1` yields `true`.
+**description_** keeps only elements of `list1` for which `prog1` yields `true`.
 
 `(1 2 3 4 5 6) (4 >) filter print` would print `(1 2 3)`.
 
 ## first
+**syntax_** `elem1 first`
 
-**syntax_**
+**description_** yields the first element of the body of `elem1`.
 
-**description_**
-
-
+`a(b c d) first print` would print `b`.
 
 ## fresh-yin
 
