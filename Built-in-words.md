@@ -73,12 +73,44 @@ Duplicates the `element` on top of the stack.
 
 Inserts `elem1` at the end of the body of `struct1`.
 
+`(a b) c append print` would print `(a b c)`.
+
 ### apply
+`list1 prog1 apply`
+
+Applies `prog1` to every element of `list1`.
+
+`(a b c) (print) apply` would print `a`, and print `b`, and print `c`.
+
 ### beep
+`beep`
+
+Beeps.
+
 ### bend
+`value1 name1 bend`
+
+Assigns `value1` to the word `name1`.
+
 ### body
+`struct1 body`
+
+Yields the body of a structure.
+
+`a(b) body print` would print `b`.
+
 ### built-in
+`built-in`
+
+Yields the list of built-in words and their Javascript source code.
+
 ### butfirst
+`struct1 butfirst`
+
+Removes the first element from the body of `struct1`.
+
+`a(b c d) butfirst print` would print `a(c d)`.
+
 ### butlast
 ### butnth
 ### cls
