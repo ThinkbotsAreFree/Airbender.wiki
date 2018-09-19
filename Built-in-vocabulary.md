@@ -163,7 +163,7 @@
 ## discard
 **syntax_** `elem1 discard`
 
-**description_** pops1 `elem1` and does nothing.
+**description_** pops `elem1` and does nothing.
 
 `a b discard print` would print `a`.
 
