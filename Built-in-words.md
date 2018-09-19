@@ -17,15 +17,21 @@
 
 **description_** substracts `num2` from `num1`.
 
+`2 5 - print` would print `3`.
+
 ## *
 **syntax_** `num2 num1 *`
 
 **description_** multiplies `num1` times `num2`.
 
+`2 2 * print` would print `4`.
+
 ## /
 **syntax_** `num2 num1 -`
 
 **description_** divides `num1` by `num2`.
+
+`16 23 / print` would print `1.4375`.
 
 ## <
 **syntax_** `num2 num1 <`
@@ -48,12 +54,12 @@
 **description_** yields `true` if `num1` is greater than or equal to `num2`. yields `false` otherwise.
 
 ## =
-**syntax_** `op2 op1 =`
+**syntax_** `elem2 elem1 =`
 
 **description_** yields `true` if `op1` is the same as `op2`. yields `false` otherwise.
 
 ## <>
-**syntax_** `op2 op1 <>`
+**syntax_** `elem2 elem1 <>`
 
 **description_** yields `true` if `op1` is not the same as `op2`. yields `false` otherwise.
 
@@ -97,9 +103,9 @@
 **description_** beeps.
 
 ## bend
-**syntax_** `value1 name1 bend`
+**syntax_** `elem1 word1 bend`
 
-**description_** assigns `value1` to the word `name1`.
+**description_** assigns the value `elem1` to the word `word1`.
 
 ## body
 **syntax_** `struct1 body`
