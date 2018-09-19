@@ -1,152 +1,152 @@
-### +
+## +
 **syntax_** `num2 num1 +`
 
 **description_** sums `num1` and `num2`.
 
 `2 3 + print` would print `5`.
 
-### -
+## -
 **syntax_** `num2 num1 -`.
 
-**description_** Substracts `num2` from `num1`.
+**description_** substracts `num2` from `num1`.
 
-### *
+## *
 **syntax_** `num2 num1 *`
 
-**description_** Multiplies `num1` times `num2`.
+**description_** multiplies `num1` times `num2`.
 
-### /
+## /
 **syntax_** `num2 num1 -`
 
-**description_** Divides `num1` by `num2`.
+**description_** divides `num1` by `num2`.
 
-### <
+## <
 **syntax_** `num2 num1 <`
 
-**description_** Yields `true` if `num1` is less than `num2`. Yields `false` otherwise.
+**description_** yields `true` if `num1` is less than `num2`. yields `false` otherwise.
 
-### >
+## >
 **syntax_** `num2 num1 >`
 
-**description_** Yields `true` if `num1` is greater than `num2`. Yields `false` otherwise.
+**description_** yields `true` if `num1` is greater than `num2`. yields `false` otherwise.
 
-### <=
+## <=
 **syntax_** `num2 num1 <=`
 
-**description_** Yields `true` if `num1` is less than or equal to `num2`. Yields `false` otherwise.
+**description_** yields `true` if `num1` is less than or equal to `num2`. yields `false` otherwise.
 
-### >=
+## >=
 **syntax_** `num2 num1 >=`
 
-**description_** Yields `true` if `num1` is greater than or equal to `num2`. Yields `false` otherwise.
+**description_** yields `true` if `num1` is greater than or equal to `num2`. yields `false` otherwise.
 
-### =
+## =
 **syntax_** `op2 op1 =`
 
-**description_** Yields `true` if `op1` is the same as `op2`. Yields `false` otherwise.
+**description_** yields `true` if `op1` is the same as `op2`. yields `false` otherwise.
 
-### <>
+## <>
 **syntax_** `op2 op1 <>`
 
-**description_** Yields `true` if `op1` is not the same as `op2`. Yields `false` otherwise.
+**description_** yields `true` if `op1` is not the same as `op2`. yields `false` otherwise.
 
-### &
+## &
 **syntax_** `bool2 bool1 <>`
 
-**description_** Yields `true` if both `bool1` and `bool2` are true. Yields `false` otherwise.
+**description_** yields `true` if both `bool1` and `bool2` are true. yields `false` otherwise.
 
-### |
+## |
 **syntax_** `bool2 bool1 <>`
 
-**description_** Yields `true` if either `bool1` or `bool2` is true. Yields `false` otherwise.
+**description_** yields `true` if either `bool1` or `bool2` is true. yields `false` otherwise.
 
-### !
+## !
 **syntax_** `bool1 <>`
 
-**description_** Yields `true` if `bool1` is false. Yields `false` otherwise.
+**description_** yields `true` if `bool1` is false. yields `false` otherwise.
 
-### ..
+## ..
 **syntax_** `elem1 ..`
 
-**description_** Duplicates the `element` on top of the stack.
+**description_** duplicates the `element` on top of the stack.
 
-### append
+## append
 **syntax_** `struct1 elem1 append`
 
-**description_** Inserts `elem1` at the end of the body of `struct1`.
+**description_** inserts `elem1` at the end of the body of `struct1`.
 
 `(a b) c append print` would print `(a b c)`.
 
-### apply
+## apply
 **syntax_** `list1 prog1 apply`
 
-**description_** Applies `prog1` to every element of `list1`.
+**description_** applies `prog1` to every element of `list1`.
 
 `(a b c) (print) apply` would print `a`, and print `b`, and print `c`.
 
-### beep
+## beep
 **syntax_** `beep`
 
-**description_** Beeps.
+**description_** beeps.
 
-### bend
+## bend
 **syntax_** `value1 name1 bend`
 
-**description_** Assigns `value1` to the word `name1`.
+**description_** assigns `value1` to the word `name1`.
 
-### body
+## body
 **syntax_** `struct1 body`
 
-**description_** Yields the body of a structure.
+**description_** yields the body of a structure.
 
 `a(b) body print` would print `b`.
 
-### built-in
+## built-in
 **syntax_** `built-in`
 
-**description_** Yields the list of built-in words and their Javascript source code.
+**description_** yields the list of built-in words and their javascript source code.
 
-### butfirst
+## butfirst
 **syntax_** `struct1 butfirst`
 
-**description_** Removes the first element from the body of `struct1`.
+**description_** removes the first element from the body of `struct1`.
 
 `a(b c d) butfirst print` would print `a(c d)`.
 
-### butlast
+## butlast
 **syntax_** `struct1 butlast`
 
-**description_** Removes the last element from the body of `struct1`.
+**description_** removes the last element from the body of `struct1`.
 
 `a(b c d) butlast print` would print `a(b c)`.
 
-### butnth
+## butnth
 **syntax_** `struct1 num1 butnth`
 
-**description_** Removes the nth element from the body of `struct1`.
+**description_** removes the nth element from the body of `struct1`.
 
 `a(b c d) 2 butnth print` would print `a(b d)`.
 
-### cls
+## cls
 **syntax_** `cls`
 
-**description_** Clears the terminal's screen.
+**description_** clears the terminal's screen.
 
-### confirm
+## confirm
 **syntax_** `text1 confirm`
 
-**description_** Asks a yes/no question to the user. Yields `true` for "yes" or `false` for no.
+**description_** asks a yes/no question to the user. yields `true` for "yes" or `false` for no.
 
-`[Is everything ok?] confirm print` would print `Is everything ok? (y/n)`, and wait for the user to press Y or N. Then it would print `true` or `false`, depending on the user's choice.
+`[is everything ok?] confirm print` would print `is everything ok? (y/n)`, and wait for the user to press y or n. then it would print `true` or `false`, depending on the user's choice.
 
-### construct
+## construct
 **syntax_** `num1 elem1 construct`
 
-**description_** Builds a head/body structure based on the head `elem1` and the number `num1` of elements to include in the body.
+**description_** builds a head/body structure based on the head `elem1` and the number `num1` of elements to include in the body.
 
 `a b c 3 x construct print` would print `x(a b c)`.
 
-### depth
+## depth
 
 **syntax_**
 
@@ -154,7 +154,7 @@
 
 **example**_
 
-### discard
+## discard
 
 **syntax_**
 
@@ -162,7 +162,7 @@
 
 **example**_
 
-### do
+## do
 
 **syntax_**
 
@@ -170,7 +170,7 @@
 
 **example**_
 
-### do-in
+## do-in
 
 **syntax_**
 
@@ -178,7 +178,7 @@
 
 **example**_
 
-### edit
+## edit
 
 **syntax_**
 
@@ -186,7 +186,7 @@
 
 **example**_
 
-### emit
+## emit
 
 **syntax_**
 
@@ -194,7 +194,7 @@
 
 **example**_
 
-### emit-after
+## emit-after
 
 **syntax_**
 
@@ -202,7 +202,7 @@
 
 **example**_
 
-### editor
+## editor
 
 **syntax_**
 
@@ -210,7 +210,7 @@
 
 **example**_
 
-### filter
+## filter
 
 **syntax_**
 
@@ -218,7 +218,7 @@
 
 **example**_
 
-### first
+## first
 
 **syntax_**
 
@@ -226,7 +226,7 @@
 
 **example**_
 
-### fresh-yin
+## fresh-yin
 
 **syntax_**
 
@@ -234,7 +234,7 @@
 
 **example**_
 
-### head
+## head
 
 **syntax_**
 
@@ -242,7 +242,7 @@
 
 **example**_
 
-### hole
+## hole
 
 **syntax_**
 
@@ -250,7 +250,7 @@
 
 **example**_
 
-### if
+## if
 
 **syntax_**
 
@@ -258,7 +258,7 @@
 
 **example**_
 
-### ife
+## ife
 
 **syntax_**
 
@@ -266,7 +266,7 @@
 
 **example**_
 
-### input
+## input
 
 **syntax_**
 
@@ -274,7 +274,7 @@
 
 **example**_
 
-### input-password
+## input-password
 
 **syntax_**
 
@@ -282,7 +282,7 @@
 
 **example**_
 
-### insert
+## insert
 
 **syntax_**
 
@@ -290,7 +290,7 @@
 
 **example**_
 
-### interpret
+## interpret
 
 **syntax_**
 
@@ -298,7 +298,7 @@
 
 **example**_
 
-### intersection
+## intersection
 
 **syntax_**
 
@@ -306,7 +306,7 @@
 
 **example**_
 
-### is
+## is
 
 **syntax_**
 
@@ -314,7 +314,7 @@
 
 **example**_
 
-### last
+## last
 
 **syntax_**
 
@@ -322,7 +322,7 @@
 
 **example**_
 
-### length
+## length
 
 **syntax_**
 
@@ -330,7 +330,7 @@
 
 **example**_
 
-### login
+## login
 
 **syntax_**
 
@@ -338,7 +338,7 @@
 
 **example**_
 
-### logout
+## logout
 
 **syntax_**
 
@@ -346,7 +346,7 @@
 
 **example**_
 
-### map
+## map
 
 **syntax_**
 
@@ -354,7 +354,7 @@
 
 **example**_
 
-### match
+## match
 
 **syntax_**
 
@@ -362,7 +362,7 @@
 
 **example**_
 
-### nothing
+## nothing
 
 **syntax_**
 
@@ -370,7 +370,7 @@
 
 **example**_
 
-### nth
+## nth
 
 **syntax_**
 
@@ -378,7 +378,7 @@
 
 **example**_
 
-### prepend
+## prepend
 
 **syntax_**
 
@@ -386,7 +386,7 @@
 
 **example**_
 
-### previous-yin
+## previous-yin
 
 **syntax_**
 
@@ -394,7 +394,7 @@
 
 **example**_
 
-### print
+## print
 
 **syntax_**
 
@@ -402,7 +402,7 @@
 
 **example**_
 
-### quote
+## quote
 
 **syntax_**
 
@@ -410,7 +410,7 @@
 
 **example**_
 
-### range
+## range
 
 **syntax_**
 
@@ -418,7 +418,7 @@
 
 **example**_
 
-### reduce
+## reduce
 
 **syntax_**
 
@@ -426,7 +426,7 @@
 
 **example**_
 
-### repeat
+## repeat
 
 **syntax_**
 
@@ -434,7 +434,7 @@
 
 **example**_
 
-### send
+## send
 
 **syntax_**
 
@@ -442,7 +442,7 @@
 
 **example**_
 
-### sentence
+## sentence
 
 **syntax_**
 
@@ -450,7 +450,7 @@
 
 **example**_
 
-### source
+## source
 
 **syntax_**
 
@@ -458,7 +458,7 @@
 
 **example**_
 
-### step-limit
+## step-limit
 
 **syntax_**
 
@@ -466,7 +466,7 @@
 
 **example**_
 
-### top
+## top
 
 **syntax_**
 
@@ -474,7 +474,7 @@
 
 **example**_
 
-### tree
+## tree
 
 **syntax_**
 
@@ -482,7 +482,7 @@
 
 **example**_
 
-### union
+## union
 
 **syntax_**
 
@@ -490,7 +490,7 @@
 
 **example**_
 
-### unquote
+## unquote
 
 **syntax_**
 
@@ -498,7 +498,7 @@
 
 **example**_
 
-### unsentence
+## unsentence
 
 **syntax_**
 
@@ -506,7 +506,7 @@
 
 **example**_
 
-### unwhirl
+## unwhirl
 
 **syntax_**
 
@@ -514,7 +514,7 @@
 
 **example**_
 
-### unword
+## unword
 
 **syntax_**
 
@@ -522,7 +522,7 @@
 
 **example**_
 
-### user-defined
+## user-defined
 
 **syntax_**
 
@@ -530,7 +530,7 @@
 
 **example**_
 
-### when
+## when
 
 **syntax_**
 
@@ -538,7 +538,7 @@
 
 **example**_
 
-### whirl
+## whirl
 
 **syntax_**
 
@@ -546,7 +546,7 @@
 
 **example**_
 
-### word
+## word
 
 **syntax_**
 
@@ -554,7 +554,7 @@
 
 **example**_
 
-### yang
+## yang
 
 **syntax_**
 
@@ -562,7 +562,7 @@
 
 **example**_
 
-### yin
+## yin
 
 **syntax_**
 
