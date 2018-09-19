@@ -175,52 +175,38 @@
 `(ok print) do` would print `ok`.
 
 ## do-in
+**syntax_** `prog1 do-in`
 
-**syntax_**
+**description_** executes `prog1` inside its body.
 
-**description_**
-
-
+`x(2 2 +) do-in print` would print `x(4)`.
 
 ## edit
+**syntax_** `elem1 edit`
 
-**syntax_**
-
-**description_**
-
-
-
-## emit
-
-**syntax_**
-
-**description_**
-
-
-
-## emit-after
-
-**syntax_**
-
-**description_**
-
-
+**description_** loads `elem1` in editor and shows editor.
 
 ## editor
+**syntax_** `editor`
 
-**syntax_**
+**description_** yields the content of the editor.
 
-**description_**
+## emit
+**syntax_** `elem1 word1 emit`
 
+**description_** emits an event named `word1` with `elem1` as data.
 
+## emit-after
+**syntax_** `elem1 word1 num1 emit-after`
+
+**description_** after `num1` ms, emits an event named `word1` with `elem1` as data.
 
 ## filter
+**syntax_** `list1 prog1 filter`
 
-**syntax_**
+**description_** applies `prog1` to every element of `list1`, and keep only elements for which `prog1` yields `true`.
 
-**description_**
-
-
+`(1 2 3 4 5 6) (4 >) filter print` would print `(1 2 3)`.
 
 ## first
 
