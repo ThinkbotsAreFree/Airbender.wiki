@@ -1,3 +1,10 @@
+
+
+**syntax_**
+
+**description_**
+
+
 ## +
 **syntax_** `num2 num1 +`
 
@@ -152,7 +159,7 @@
 
 **description_**
 
-**example**_
+
 
 ## discard
 
@@ -160,7 +167,7 @@
 
 **description_**
 
-**example**_
+
 
 ## do
 
@@ -168,7 +175,7 @@
 
 **description_**
 
-**example**_
+
 
 ## do-in
 
@@ -176,7 +183,7 @@
 
 **description_**
 
-**example**_
+
 
 ## edit
 
@@ -184,7 +191,7 @@
 
 **description_**
 
-**example**_
+
 
 ## emit
 
@@ -192,7 +199,7 @@
 
 **description_**
 
-**example**_
+
 
 ## emit-after
 
@@ -200,7 +207,7 @@
 
 **description_**
 
-**example**_
+
 
 ## editor
 
@@ -208,7 +215,7 @@
 
 **description_**
 
-**example**_
+
 
 ## filter
 
@@ -216,7 +223,7 @@
 
 **description_**
 
-**example**_
+
 
 ## first
 
@@ -224,7 +231,7 @@
 
 **description_**
 
-**example**_
+
 
 ## fresh-yin
 
@@ -232,7 +239,7 @@
 
 **description_**
 
-**example**_
+
 
 ## head
 
@@ -240,7 +247,7 @@
 
 **description_**
 
-**example**_
+
 
 ## hole
 
@@ -248,7 +255,7 @@
 
 **description_**
 
-**example**_
+
 
 ## if
 
@@ -256,7 +263,7 @@
 
 **description_**
 
-**example**_
+
 
 ## ife
 
@@ -264,7 +271,7 @@
 
 **description_**
 
-**example**_
+
 
 ## input
 
@@ -272,7 +279,7 @@
 
 **description_**
 
-**example**_
+
 
 ## input-password
 
@@ -280,7 +287,7 @@
 
 **description_**
 
-**example**_
+
 
 ## insert
 
@@ -288,7 +295,7 @@
 
 **description_**
 
-**example**_
+
 
 ## interpret
 
@@ -296,7 +303,7 @@
 
 **description_**
 
-**example**_
+
 
 ## intersection
 
@@ -304,7 +311,7 @@
 
 **description_**
 
-**example**_
+
 
 ## is
 
@@ -312,7 +319,7 @@
 
 **description_**
 
-**example**_
+
 
 ## last
 
@@ -320,7 +327,7 @@
 
 **description_**
 
-**example**_
+
 
 ## length
 
@@ -328,7 +335,7 @@
 
 **description_**
 
-**example**_
+
 
 ## login
 
@@ -336,7 +343,7 @@
 
 **description_**
 
-**example**_
+
 
 ## logout
 
@@ -344,7 +351,7 @@
 
 **description_**
 
-**example**_
+
 
 ## map
 
@@ -352,7 +359,7 @@
 
 **description_**
 
-**example**_
+
 
 ## match
 
@@ -360,7 +367,7 @@
 
 **description_**
 
-**example**_
+
 
 ## nothing
 
@@ -368,7 +375,7 @@
 
 **description_**
 
-**example**_
+
 
 ## nth
 
@@ -376,7 +383,7 @@
 
 **description_**
 
-**example**_
+
 
 ## prepend
 
@@ -384,7 +391,7 @@
 
 **description_**
 
-**example**_
+
 
 ## previous-yin
 
@@ -392,7 +399,7 @@
 
 **description_**
 
-**example**_
+
 
 ## print
 
@@ -400,7 +407,7 @@
 
 **description_**
 
-**example**_
+
 
 ## quote
 
@@ -408,7 +415,7 @@
 
 **description_**
 
-**example**_
+
 
 ## range
 
@@ -416,7 +423,7 @@
 
 **description_**
 
-**example**_
+
 
 ## reduce
 
@@ -424,7 +431,7 @@
 
 **description_**
 
-**example**_
+
 
 ## repeat
 
@@ -432,7 +439,7 @@
 
 **description_**
 
-**example**_
+
 
 ## send
 
@@ -440,7 +447,7 @@
 
 **description_**
 
-**example**_
+
 
 ## sentence
 
@@ -448,7 +455,7 @@
 
 **description_**
 
-**example**_
+
 
 ## source
 
@@ -456,7 +463,7 @@
 
 **description_**
 
-**example**_
+
 
 ## step-limit
 
@@ -464,7 +471,7 @@
 
 **description_**
 
-**example**_
+
 
 ## top
 
@@ -472,7 +479,7 @@
 
 **description_**
 
-**example**_
+
 
 ## tree
 
@@ -480,7 +487,7 @@
 
 **description_**
 
-**example**_
+
 
 ## union
 
@@ -488,7 +495,7 @@
 
 **description_**
 
-**example**_
+
 
 ## unquote
 
@@ -496,7 +503,7 @@
 
 **description_**
 
-**example**_
+
 
 ## unsentence
 
@@ -504,7 +511,7 @@
 
 **description_**
 
-**example**_
+
 
 ## unwhirl
 
@@ -512,7 +519,7 @@
 
 **description_**
 
-**example**_
+
 
 ## unword
 
@@ -520,7 +527,7 @@
 
 **description_**
 
-**example**_
+
 
 ## user-defined
 
@@ -528,7 +535,7 @@
 
 **description_**
 
-**example**_
+
 
 ## when
 
@@ -536,7 +543,7 @@
 
 **description_**
 
-**example**_
+
 
 ## whirl
 
@@ -544,7 +551,7 @@
 
 **description_**
 
-**example**_
+
 
 ## word
 
@@ -552,7 +559,7 @@
 
 **description_**
 
-**example**_
+
 
 ## yang
 
@@ -560,7 +567,7 @@
 
 **description_**
 
-**example**_
+
 
 ## yin
 
@@ -568,4 +575,4 @@
 
 **description_**
 
-**example**_
+
