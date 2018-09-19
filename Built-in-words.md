@@ -1,9 +1,5 @@
 
-
-**syntax_**
-
-**description_**
-
+***
 
 ## +
 **syntax_** `num2 num1 +`
@@ -11,6 +7,8 @@
 **description_** sums `num1` and `num2`.
 
 `2 3 + print` would print `5`.
+
+***
 
 ## -
 **syntax_** `num2 num1 -`.
