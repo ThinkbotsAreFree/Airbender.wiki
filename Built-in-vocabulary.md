@@ -211,7 +211,7 @@
 ## first
 **syntax_** `struct1 first`
 
-**description_** yields the first element of the body of `elem1`.
+**description_** yields the first element of the body of `struct1`.
 
 `a(b c d) first print` would print `b`.
 
@@ -233,20 +233,18 @@
 **description_** yields an empty element.
 
 ## if
+**syntax_** `prog1 bool1 if`
 
-**syntax_**
+**description_** executes `prog1` if `bool1` is true.
 
-**description_**
-
-
+`(yes print) 4 3 < if` would print `yes`.
 
 ## ife
+**syntax_** `prog2 prog1 bool1 if`
 
-**syntax_**
+**description_** executes `prog1` if `bool1` is true. executes `prog2` otherwise.
 
-**description_**
-
-
+`(no) (yes) 4 3 > ife print` would print `no`.
 
 ## input
 
