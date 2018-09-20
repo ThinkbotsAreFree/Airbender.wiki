@@ -275,36 +275,32 @@
 `[ok print] interpret` would print `ok`.
 
 ## intersection
+**syntax_** `struct2 struct1 intersection`
 
-**syntax_**
+**description_** yields a structure which has the same head as `struct1`, and a body made of the intersection of the bodies of `struct1` and `struct2`.
 
-**description_**
-
-
+`x(a b c d) y(c d e f) intersection print` would print `y(c d)`.
 
 ## is
+**syntax_** `struct1 is`
 
-**syntax_**
+**description_** defines a new value for the program stack (yang) or the data stack (yin). `struct1` has to be `yin(content)` or `yang(content)`.
 
-**description_**
-
-
+`yin(a b c) is` would replace the data stack with a new data stack containing `a`, `b` and `c`, leaving `c` on top of the stack.
 
 ## last
+**syntax_** `struct1 last`
 
-**syntax_**
+**description_** yields the last element of the body of `struct1`.
 
-**description_**
-
-
+`a(b c d) last print` would print `d`.
 
 ## length
+**syntax_** `elem1 length`
 
-**syntax_**
+**description_** yields the number of characters of `elem1` if `elem1` is an atom. yields the number of elements in the body of `elem1` if `elem1` is a structure.
 
-**description_**
-
-
+`abcd length print a(b c d) length print` would print `4` and would print `3`.
 
 ## login
 
