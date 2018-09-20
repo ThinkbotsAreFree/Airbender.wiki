@@ -251,15 +251,14 @@
 
 **description_** prints `text1`, prompts the user for input, and yields the input.
 
-`[What's your name] input [Nice to meet you, ] 2 sentence print` would print `What's your name`, would wait for user input, and would print `Nice to meet you, username`.
+`[What's your name] input [Nice to meet you,] 2 sentence print` would print `What's your name`, would wait for user to input a username, and would print `Nice to meet you, username`.
 
-## input-password
+## input-hidden
+**syntax_** `text1 input-hidden`
 
-**syntax_**
+**description_** prints `text1`, prompts the user for secret input, and yields the input. the characters the user types will be hidden.
 
-**description_**
-
-
+`[Choose a password] input 'pwd bend` would print `Choose a password`, would wait for user to secretly input a password, and would store it in the word `pwd`.
 
 ## insert
 
