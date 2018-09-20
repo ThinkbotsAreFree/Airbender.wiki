@@ -172,7 +172,7 @@
 
 **description_** executes `prog1`.
 
-`(ok print) do` would print `ok`.
+`x(ok print) do` would print `ok`.
 
 ## do-in
 **syntax_** `prog1 do-in`
@@ -184,7 +184,7 @@
 ## edit
 **syntax_** `elem1 edit`
 
-**description_** loads `elem1` in editor and shows editor.
+**description_** loads `elem1` in the editor and shows the editor.
 
 ## editor
 **syntax_** `editor`
@@ -206,7 +206,7 @@
 
 **description_** keeps only elements of `struct1` for which `prog1` yields `true`.
 
-`(1 2 3 4 5 6) (4 >) filter print` would print `(1 2 3)`.
+`x(1 2 3 4 5 6) (4 >) filter print` would print `x(1 2 3)`.
 
 ## first
 **syntax_** `struct1 first`
@@ -251,21 +251,21 @@
 
 **description_** prints `text1`, prompts the user for input, and yields the input.
 
-`[What's your name] input [Nice to meet you,] 2 sentence print` would print `What's your name`, would wait for user to input a username, and would print `Nice to meet you, username`.
+`[what's your name] input [nice to meet you,] 2 sentence print` would print `what's your name`, would wait for user to input a username, and would print `nice to meet you, username`.
 
 ## input-hidden
 **syntax_** `text1 input-hidden`
 
 **description_** prints `text1`, prompts the user for secret input, and yields the input. the characters the user types will be hidden.
 
-`[Choose a password] input-hidden 'pwd bend` would print `Choose a password`, would wait for user to secretly input a password, and would store it in the word `pwd`.
+`[choose a password] input-hidden 'pwd bend` would print `choose a password`, would wait for user to secretly input a password, and would store it in the word `pwd`.
 
 ## insert
 **syntax_** `struct1 num1 elem1 insert`
 
 **description_** inserts `elem1` at position `num1` in the body of `struct1`.
 
-`(a b c d) 2 x insert print` would print `(a x b c d)`.
+`x(a b c d) 2 z insert print` would print `x(a z b c d)`.
 
 ## interpret
 **syntax_** `text1 interpret`
