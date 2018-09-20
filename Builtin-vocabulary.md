@@ -484,17 +484,13 @@
 `ab cd ef 3 word print` would print `efcdab`.
 
 ## yang
+**syntax_** `yang`
 
-**syntax_**
-
-**description_**
-
-
+**description_** yields the program stack.
 
 ## yin
+**syntax_** `yin`
 
-**syntax_**
-
-**description_**
+**description_** yields the data stack.
 
 
