@@ -261,20 +261,18 @@
 `[Choose a password] input-hidden 'pwd bend` would print `Choose a password`, would wait for user to secretly input a password, and would store it in the word `pwd`.
 
 ## insert
+**syntax_** `struct1 num1 elem1 insert`
 
-**syntax_**
+**description_** inserts `elem1` at position `num1` in the body of `struct1`.
 
-**description_**
-
-
+`(a b c d) 2 x insert print` would print `(a x b c d)`.
 
 ## interpret
+**syntax_** `text1 interpret`
 
-**syntax_**
+**description_** parses `text1` and executes the parsed program.
 
-**description_**
-
-
+`[ok print] interpret` would print `ok`.
 
 ## intersection
 
