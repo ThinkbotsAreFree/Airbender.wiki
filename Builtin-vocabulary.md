@@ -345,7 +345,7 @@
 
 **description_** inserts `elem1` at the beginning of the body of `struct1`.
 
-`(b c) a append print` would print `(a b c)`.
+`(b c) a prepend print` would print `(a b c)`.
 
 
 ## previous-yin
