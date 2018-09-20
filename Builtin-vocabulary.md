@@ -375,36 +375,30 @@
 `2 8 0 range print` would print `(0 2 4 6 8)`
 
 ## reduce
+**syntax_** `struct1 prog1 reduce`
 
-**syntax_**
+**description_** reduces the body of `struct1` to one single element by applying `prog1` to its members.
 
-**description_**
-
-
+`x(1 2 3 4) (+) reduce print` would print `x(10)`.
 
 ## repeat
+**syntax_** `elem1 num1 repeat`
 
-**syntax_**
+**description_** creates `num1` instances of `elem1`, and makes them the next elements of the program stack.
 
-**description_**
-
-
+`a b c 'print 3 repeat` would print `c`, and would print `b`, and would print `a`.
 
 ## send
+**syntax_** `elem1 send`
 
-**syntax_**
-
-**description_**
-
-
+**description_** sends `elem1` to every online airbender instance.
 
 ## sentence
+**syntax_** `num1 sentence`
 
-**syntax_**
+**description_** pops `num1` elements and yield a text made of space-separated string representations of these elements.
 
-**description_**
-
-
+`one two three 3 sentence print` would print `one two three`.
 
 ## source
 
