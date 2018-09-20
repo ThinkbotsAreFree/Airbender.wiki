@@ -258,7 +258,7 @@
 
 **description_** prints `text1`, prompts the user for secret input, and yields the input. the characters the user types will be hidden.
 
-`[Choose a password] input 'pwd bend` would print `Choose a password`, would wait for user to secretly input a password, and would store it in the word `pwd`.
+`[Choose a password] input-hidden 'pwd bend` would print `Choose a password`, would wait for user to secretly input a password, and would store it in the word `pwd`.
 
 ## insert
 
