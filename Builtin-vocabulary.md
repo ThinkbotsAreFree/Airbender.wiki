@@ -303,28 +303,23 @@
 `abcd length print a(b c d) length print` would print `4` and would print `3`.
 
 ## login
+**syntax_** `word1 login`
 
-**syntax_**
+**description_** logs in to the airbender communication channel, with `word1` as agent name.
 
-**description_**
-
-
+`foo login` would login as agent `foo`.
 
 ## logout
+**syntax_** `logout`
 
-**syntax_**
-
-**description_**
-
-
+**description_** logs out from the airbender communication channel.
 
 ## map
+**syntax_** `struct1 prog1 map`
 
-**syntax_**
+**description_** yields a structure which has the same head as `struct1`, and a body resulting of the application of `prog1` to every element of the body of `struct1`.
 
-**description_**
-
-
+`x(1 2 3) (2 *) map print` would print `x(2 4 6)`.
 
 ## match
 
