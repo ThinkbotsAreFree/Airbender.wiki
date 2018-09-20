@@ -247,12 +247,11 @@
 `(no) (yes) 4 3 > ife print` would print `no`.
 
 ## input
+**syntax_** `text1 input`
 
-**syntax_**
+**description_** prints `text1`, prompts the user for input, and yields the input.
 
-**description_**
-
-
+`[What's your name] input [Nice to meet you, ] 2 sentence print` would print `What's your name`, would wait for user input, and would print `Nice to meet you, username`.
 
 ## input-password
 
