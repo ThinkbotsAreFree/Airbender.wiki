@@ -470,20 +470,18 @@
 `(click print) button when` would print `click` whenever the central airbender button is clicked.
 
 ## whirl
+**syntax_** `struct2 struct1 whirl`
 
-**syntax_**
+**description_** creates a whirl with `struct1` as pattern and `struct2` as template.
 
-**description_**
-
-
+`(x print) (a #x b) whirl a 5 b` would print `5`.
 
 ## word
+**syntax_** `num1 word`
 
-**syntax_**
+**description_** concatenates `num1` words and yields the resulting word.
 
-**description_**
-
-
+`ab cd ef 3 word print` would print `efcdab`.
 
 ## yang
 
