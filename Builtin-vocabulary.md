@@ -446,36 +446,28 @@
 `[one two three] unsentence print print print` would print `one`, and would print `two`, and would print `three`.
 
 ## unwhirl
+**syntax_** `struct1 unwhirl`
 
-**syntax_**
-
-**description_**
-
-
+**description_** undo every whirl defined with `struct1` as pattern.
 
 ## unword
+**syntax_** `word1 unword`
 
-**syntax_**
+**description_** splits `word1` in characters.
 
-**description_**
-
-
+`abc unword print print print` would print `a`, and would print `b`, and would print `c`.
 
 ## user-defined
+**syntax_** `user-defined`
 
-**syntax_**
-
-**description_**
-
-
+**description_** yields the list of user-defined words and their value.
 
 ## when
+**syntax_** `prog1 word1 when`
 
-**syntax_**
+**description_** attach a listener to the event named `word1`, so `prog1` is executed whenever this event happens.
 
-**description_**
-
-
+`(click print) button when` would print `click` whenever the central airbender button is clicked.
 
 ## whirl
 
