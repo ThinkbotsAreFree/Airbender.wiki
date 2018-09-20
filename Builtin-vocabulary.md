@@ -349,36 +349,30 @@
 
 
 ## previous-yin
+**syntax_** `previous-yin`
 
-**syntax_**
-
-**description_**
-
-
+**description_** restores the data stack to what it was before `fresh-yin`.
 
 ## print
+**syntax_** `elem1 print`
 
-**syntax_**
+**description_** prints `elem1` to the terminal.
 
-**description_**
-
-
+`ok print` would print `ok`.
 
 ## quote
+**syntax_** `elem1 quote`
 
-**syntax_**
+**description_** yields a quoted version of `elem1`.
 
-**description_**
-
-
+`a quote print` would print `'a`.
 
 ## range
+**syntax_** `num3 num2 num1 range`
 
-**syntax_**
+**description_** yields a list of number ranging from `num1` to `num2`, with step `num3`.
 
-**description_**
-
-
+`2 8 0 range print` would print `(0 2 4 6 8)`
 
 ## reduce
 
