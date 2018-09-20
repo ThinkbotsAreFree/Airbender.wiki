@@ -332,7 +332,7 @@
 
 **syntax_** `nothing`
 
-**description_** ¯\_(ツ)_/¯
+**description_** ¯\\_(ツ)_/¯
 
 ## nth
 
