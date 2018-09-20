@@ -329,25 +329,23 @@
 `a(b c(d) e) #h(b #two e) match two print` would assign `a` to the word `h`, would assign `c(d)` to the word `two`, and would print `c(d)`.
 
 ## nothing
-
 **syntax_** `nothing`
 
-**description_** ¯\\_(ツ)_/¯
+**description_**
 
 ## nth
+**syntax_** `struct1 num1 nth`
 
-**syntax_**
+**description_** yields the element number `num1` of the body of `struct1`.
 
-**description_**
-
-
+`a(b c d) 2 nth print` would print `c`.
 
 ## prepend
+**syntax_** `struct1 elem1 prepend`
 
-**syntax_**
+**description_** inserts `elem1` at the beginning of the body of `struct1`.
 
-**description_**
-
+`(b c) a append print` would print `(a b c)`.
 
 
 ## previous-yin
