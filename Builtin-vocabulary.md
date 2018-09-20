@@ -324,17 +324,15 @@
 ## match
 **syntax_** `elem2 elem1 match`
 
-**description_** performs code pattern matching on `elem2` with the pattern `elem1`. bends the wildcards to the corresponding elements.
+**description_** performs code pattern matching on `elem2` with the pattern `elem1`. bends wildcards to the corresponding elements.
 
 `a(b c(d) e) #h(b #two e) match two print` would assign `a` to the word `h`, would assign `c(d)` to the word `two`, and would print `c(d)`.
 
 ## nothing
 
-**syntax_**
+**syntax_** `nothing`
 
-**description_**
-
-
+**description_** ¯\_(ツ)_/¯
 
 ## nth
 
