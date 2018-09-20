@@ -326,7 +326,7 @@
 
 **description_** performs code pattern matching on `elem2` with the pattern `elem1`. bends the wildcards to the corresponding elements.
 
-`a(b c(d) e) #h(#one #two e) match two print` would assign `a` to the word `h`, would assign `b` to the word `one`, would assign `c(d)` to the word `two`, and would print `two`.
+`a(b c(d) e) #h(b #two e) match two print` would assign `a` to the word `h`, would assign `c(d)` to the word `two`, and would print `c(d)`.
 
 ## nothing
 
