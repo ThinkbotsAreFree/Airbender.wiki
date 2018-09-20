@@ -398,63 +398,52 @@
 
 **description_** pops `num1` elements and yield a text made of space-separated string representations of these elements.
 
-`one two three 3 sentence print` would print `one two three`.
+`one two three 3 sentence print` would print `three two one`.
 
 ## source
+**syntax_** `word1 source`
 
-**syntax_**
+**description_** yields the value of `word1`.
 
-**description_**
-
-
+`5 a bend 'a source print` would print `5`.
 
 ## step-limit
+**syntax_** `num1 step-limit`
 
-**syntax_**
-
-**description_**
-
-
+**description_** defines a new maximum step count for the interpreter, to prevent infinite loop. defaults to 999.
 
 ## top
+**syntax_** `elem1 top`
 
-**syntax_**
+**description_** yields the head of the head of the head... (etc.) of `elem1`.
 
-**description_**
-
-
+`a(b)(c)(d)(e)(f) top print` would print `a`.
 
 ## tree
+**syntax_** `elem1 tree`
 
-**syntax_**
-
-**description_**
-
-
+**description_** hides the editor and shows instead a tree representation of `elem1`.
 
 ## union
+**syntax_** `struct2 struct1 union`
 
-**syntax_**
+**description_** yields a structure which has the same head as `struct1`, and a body made of the union of the bodies of `struct1` and `struct2`.
 
-**description_**
-
-
+`x(a b c d) y(c d e f) union print` would print `y(c d e f a b)`.
 
 ## unquote
+**syntax_** `elem1 unquote`
 
-**syntax_**
+**description_** yields an unquoted version of `elem1`.
 
-**description_**
-
-
+`''a unquote print` would print `a`.
 
 ## unsentence
+**syntax_** `text1 unsentence`
 
-**syntax_**
+**description_** splits a text on space characters.
 
-**description_**
-
-
+`[one two three] unsentence print print print` would print `one`, and would print `two`, and would print `three`.
 
 ## unwhirl
 
