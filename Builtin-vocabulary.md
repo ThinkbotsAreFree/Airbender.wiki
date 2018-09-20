@@ -322,12 +322,11 @@
 `x(1 2 3) (2 *) map print` would print `x(2 4 6)`.
 
 ## match
+**syntax_** `elem2 elem1 match`
 
-**syntax_**
+**description_** performs code pattern matching on `elem2` with the pattern `elem1`. bends the wildcards to the corresponding elements.
 
-**description_**
-
-
+`a(b c(d) e) #h(#one #two e) match two print` would assign `a` to the word `h`, would assign `b` to the word `one`, would assign `c(d)` to the word `two`, and would print `two`.
 
 ## nothing
 
