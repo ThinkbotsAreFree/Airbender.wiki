@@ -85,9 +85,9 @@
 `(a b) c append print` would print `(a b c)`.
 
 ## apply
-**syntax_** `list1 prog1 apply`
+**syntax_** `struct1 prog1 apply`
 
-**description_** applies `prog1` to every element of `list1`.
+**description_** applies `prog1` to every element of `struct1`.
 
 `(a b c) (print) apply` would print `a`, and print `b`, and print `c`.
 
@@ -202,9 +202,9 @@
 **description_** after `num1` ms, emits an event named `word1` with `elem1` as data.
 
 ## filter
-**syntax_** `list1 prog1 filter`
+**syntax_** `struct1 prog1 filter`
 
-**description_** keeps only elements of `list1` for which `prog1` yields `true`.
+**description_** keeps only elements of `struct1` for which `prog1` yields `true`.
 
 `(1 2 3 4 5 6) (4 >) filter print` would print `(1 2 3)`.
 
