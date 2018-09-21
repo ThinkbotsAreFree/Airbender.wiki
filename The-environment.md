@@ -1,0 +1,1 @@
+![The environment](https://github.com/ThinkbotsAreFree/Airbender/blob/master/img/environment-zones.png)
