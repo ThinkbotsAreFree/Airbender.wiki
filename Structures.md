@@ -15,11 +15,15 @@ The head of a structure can be a structure. Wait. Let's see what it looks like.
 
 The body of `a(b c)(d e)` is `d e`, and its head is `a(b c)`.
 
+&nbsp;
+
 ### S-expressions in disguise
 
 If you know a programming language of the Lisp family, you know what an s-exp is. Lispers usually consider that s-expressions are the most elegant syntax ever created, while non-lispers tend to scream and run away when they see them.
 
 Airbender's structures are exactly like s-expression, but with the *car* before the opening parenthesis, and the *cdr* alone between parentheses.
+
+&nbsp;
 
 | S-expression          | Airbender structure   |
 | --------------------- | --------------------- |
