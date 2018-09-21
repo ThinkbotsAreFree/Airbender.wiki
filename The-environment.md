@@ -1,8 +1,12 @@
 
+&nbsp;
+
 The Airbender environment is divided in 3 zones:
 * The top-left zone is the editor,
 * The bottom-left zone is the terminal,
 * The right-side zone is the Etherpad.
+
+&nbsp;
 
 ![The environment](https://github.com/ThinkbotsAreFree/Airbender/blob/master/img/environment-zones.png)
 
