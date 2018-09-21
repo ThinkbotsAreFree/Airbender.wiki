@@ -1,8 +1,10 @@
-
+&nbsp;
 
 # Welcome to the Airbender wiki
 
 Here, you'll find everything you need to learn Airbender from A to Z.
+
+&nbsp;
 
 ### Content
 
