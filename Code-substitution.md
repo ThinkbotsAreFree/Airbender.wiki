@@ -2,6 +2,8 @@ In Airbender, there are no functions. Instead, you have a substitution mechanism
 
 When the special `$()()` structure is pushed on the stack, the interpreter will perform substitution.
 
+&nbsp;
+
 ### The two part of the substitution structure
 
 The first part of the $ structure, between the first parenthesis, is where you give a name to the elements which are currently on top of the stack.
