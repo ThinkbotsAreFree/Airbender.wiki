@@ -14,15 +14,15 @@ You should first get acquainted with the [environment](https://github.com/Thinkb
 
 &nbsp;
 
-You first steps will be dead-simple manipulation, explained step by step.
+Your [first steps](https://github.com/ThinkbotsAreFree/Airbender/wiki/First-steps) will be dead-simple manipulations, explained step by step.
 
 &nbsp;
 
-Then you can read a page about [code substitution](https://github.com/ThinkbotsAreFree/Airbender/wiki/Code-substitution), to learn the main high-level tool you'll use in Airbender.
+Then you can read the page about [code substitution](https://github.com/ThinkbotsAreFree/Airbender/wiki/Code-substitution), to learn the main high-level tool you'll use in Airbender.
 
 &nbsp;
 
-The [built-in vocabulary](https://github.com/ThinkbotsAreFree/Airbender/wiki/Built-in-vocabulary) reference list is rather a cheat-sheet, listing all words with a little description to remind you what they do.
+The [built-in vocabulary](https://github.com/ThinkbotsAreFree/Airbender/wiki/Built-in-vocabulary) reference list describes every word you can use in your programs.
 
 &nbsp;
 
