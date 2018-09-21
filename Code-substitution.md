@@ -40,6 +40,8 @@ You would then use it like:
 
 ### Common stack manipulation operators
 
+It is trivial to implement them...
+
 DUP *( a -- a a )* is `$(a)(a a)`
 
 DROP *( a -- )* is `$(a)()`
