@@ -623,7 +623,7 @@
 ### when
 **syntax_** `prog1 word1 when`
 
-**description_** attach a listener to the event named `word1`, so `prog1` is executed whenever this event happens.
+**description_** creates a listener to the event named `word1`, so `prog1` is executed whenever this event happens.
 
 `(click print) button when` would print `click` whenever the central airbender button is clicked.
 
