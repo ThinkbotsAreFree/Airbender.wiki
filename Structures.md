@@ -41,4 +41,4 @@ You can represent anything with s-expressions. Similarly, you can represent anyt
 
 ***
 
-Next, 
+Next, [Code substitution](https://github.com/ThinkbotsAreFree/Airbender/wiki/Code-substitution)
