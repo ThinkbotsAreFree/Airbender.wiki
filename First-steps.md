@@ -33,3 +33,9 @@ This is because the data stack is not erased after each command you type. Instea
 After popping `3` to print it, the next element `2`, which were under `3`, became the top-most element of yin. Hence when you typed `print`, `2` got printed.
 
 &nbsp;
+
+### Showing yin
+
+You can see the content of yin by typing `yin print`. The interpreter prints `yin(1)`, which is the current state of the data stack. It contains only `1`.
+
+The `yin` word pushes a representation of the data stack on the data stack.
