@@ -18,7 +18,7 @@ The editor is a simple enhanced textarea. There is no syntax highlighting, and n
 
 Unlike regular textareas, it handles tabs nicely, which means you can indent your code using the Tab key as usual.
 
-If your browser supports it, you can drag and drop a file directly in the editor to append its content automatically.
+If your browser supports it, you can drag and drop a file directly in the editor to load its content automatically.
 
 &nbsp;
 
