@@ -55,3 +55,7 @@ For example, to calculate (3 + 4 + 5) * 6, type `3 4 + 5 + 6 * print`. The inter
 First `3 4 +` is calculated, which yields `7`on yin. Then `7 5 +` is calculated, which yields `12` on yin. Then `12 6 *` is calculated, which yields `72` on yin, and `72` is printed by `print`.
 
 &nbsp;
+
+***
+
+Next: [Code substitution](https://github.com/ThinkbotsAreFree/Airbender/wiki/Code-substitution)
