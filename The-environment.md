@@ -47,3 +47,6 @@ The Etherpad will be visible if two conditions are met:
 Between the editor and the terminal, there is a single button, labelled "Airbender".
 
 By default, clicking it will execute the code contained in the editor (this behavior, though, is overridable).
+
+&nbsp;
+
