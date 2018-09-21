@@ -46,7 +46,7 @@ The `yin` word pushes a representation of the data stack on the data stack. This
 
 Common operators like `+`, `-`, `*`, and `/`, all behave the same way: they pop the two top-most elements of yin, and push the result of the operation on yin.
 
-If you're following this exactly, `1` should still be in yin. Type `4 + print`. The interpret prints `5`, which is the result of 1 + 4.
+If you're following this documentation exactly, `1` should still be in yin. Type `4 + print`. The interpret prints `5`, which is the result of 1 + 4.
 
 Operations are done using postfix notation: you first give the operands, then the operator. They can be chained of course.
 
