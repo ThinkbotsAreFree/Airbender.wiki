@@ -50,3 +50,4 @@ By default, clicking it will execute the code contained in the editor (this beha
 
 &nbsp;
 
+Next: [First steps](https://github.com/ThinkbotsAreFree/Airbender/wiki/First-steps)
