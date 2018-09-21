@@ -36,7 +36,7 @@ DROP *( a -- )* is `$(a)()`
 
 SWAP *( a b -- b a )* is `$(a b)(a b)`
 
-OVER *( a b -- a b a )* is `$(a b)(a b a)`
+OVER *( a b -- a b a )* is `$(a b)(b a b)`
 
 ROT *( a b c -- b c a )* is `$(a b c)(b a c)`
 
