@@ -4,7 +4,7 @@ When the special `$()()` structure is pushed on the stack, the interpreter will 
 
 ### The two part of the substitution structure
 
-The first part of the $ structure, between the first parenthesis, is where you give a name to the elements which are currently on the top of the stack.
+The first part of the $ structure, between the first parenthesis, is where you give a name to the elements which are currently on top of the stack.
 
 For example, if the data stack is `25 33 64`, `$(foo bar baz)()` will name those 3 elements `foo` (for `64`), `bar` (for `33`) and `baz` (for `25`).
 
