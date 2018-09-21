@@ -58,4 +58,4 @@ First `3 4 +` is calculated, which yields `7`on yin. Then `7 5 +` is calculated,
 
 ***
 
-Next, [Code substitution](https://github.com/ThinkbotsAreFree/Airbender/wiki/Code-substitution).
+Next, [Structures](https://github.com/ThinkbotsAreFree/Airbender/wiki/Structures).
