@@ -38,4 +38,20 @@ After popping `3` to print it, the next element `2`, which were under `3`, becam
 
 You can see the content of yin by typing `yin print`. The interpreter prints `yin(1)`, which is the current state of the data stack. It contains only `1`.
 
-The `yin` word pushes a representation of the data stack on the data stack.
+The `yin` word pushes a representation of the data stack on the data stack. This representation can then be printed with `print`.
+
+&nbsp;
+
+### Simple math
+
+Common operators like `+`, `-`, `*`, and `/`, all behave the same way: they pop the two top-most element of yin, and push the result of the operation on yin.
+
+If you're following this exactly, `1` should still be in yin. Type `4 + print`. The interpret prints `5`, which is the result of 1 + 4.
+
+Operations are done using postfix notation: you first give the operands, then the operator. They can be chained of course.
+
+For example, to calculate (3 + 4 + 5) * 6, type `3 4 + 5 + 6 * print`. The interpreter prints `72`.
+
+First `3 4 +` is calculated, which yields `7`on yin. Then `7 5 +` is calculated, which yields `12` on yin. Then `12 6 *` is calculated, which yields `72` on yin, and `72` is printed by `print`.
+
+&nbsp;
