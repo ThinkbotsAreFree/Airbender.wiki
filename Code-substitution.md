@@ -27,3 +27,12 @@ To save a substitution, you need to quote it in order to prevent it from executi
 You would then use it like:
 
 `25 33 64 my-calc print`
+
+### Common stack manipulation operators
+
+DUP *( a -- a a )* is `$(a)(a a)`
+DROP *( a -- )* is `$(a)()`
+SWAP *( a b -- b a )* is `$(a b)(a b)`
+OVER *( a b -- a b a )* is `$(a b)(a b a)`
+ROT *( a b c -- b c a )* is `$(a b c)(b a c)`
+*...etc.*
