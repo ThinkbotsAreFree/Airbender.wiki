@@ -1,3 +1,5 @@
+&nbsp;
+
 In Airbender, there are no functions. Instead, you have a substitution mechanism that lets you replace the top of the stack with a combination of elements.
 
 When the special `$()()` structure is pushed on the stack, the interpreter will perform substitution.
@@ -10,6 +12,8 @@ The first part of the $ structure, between the first parenthesis, is where you g
 
 For example, if the data stack is `25 33 64`, `$(foo bar baz)()` will name those 3 elements `foo` (for `64`), `bar` (for `33`) and `baz` (for `25`).
 
+&nbsp;
+
 ### The second part of the substitution structure
 
 The second part of the $ structure defines what should be pushed on the data stack. The names will be replaced by the previously named elements.
@@ -17,6 +21,8 @@ The second part of the $ structure defines what should be pushed on the data sta
 For example, `25 33 64 $(foo bar baz)(1 foo 2 bar 3 baz) yin print` would print `yin(1 64 2 33 3 25)`.
 
 You can use it to do calculations, for example `25 33 64 $(foo bar baz)(baz bar - foo *) print` would print `512` (=64*(33-25)).
+
+&nbsp;
 
 ### Saving substitutions in words
 
@@ -29,6 +35,8 @@ To save a substitution, you need to quote it in order to prevent it from executi
 You would then use it like:
 
 `25 33 64 my-calc print`
+
+&nbsp;
 
 ### Common stack manipulation operators
 
@@ -43,3 +51,6 @@ OVER *( a b -- a b a )* is `$(a b)(b a b)`
 ROT *( a b c -- b c a )* is `$(a b c)(b a c)`
 
 *...etc.*
+
+&nbsp;
+
