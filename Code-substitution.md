@@ -20,7 +20,7 @@ You can use it to do calculations, for example `25 33 64 $(foo bar baz)(baz bar 
 
 The `bend` word's purpose is to redefine the meaning of words. For example, `5 a bend` assigns the value `5` to the word `a`.
 
-To save a substitution, we need to quote to prevent it from executing. For example, to save the one we made earlier, we would do:
+To save a substitution, we need to quote it in order to prevent it from executing. For example, to save the one we made earlier, we would do:
 
 `'$(foo bar baz)(baz bar - foo *) 'my-calc bend`
 
