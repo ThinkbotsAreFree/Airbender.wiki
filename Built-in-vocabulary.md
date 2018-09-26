@@ -100,10 +100,10 @@
 
 &nbsp;
 
-### ..
-**syntax_** `elem1 ..`
+### :
+**syntax_** `elem1 :`
 
-**description_** duplicates the `element` on top of the stack.
+**description_** duplicates the element `elem1` on top of the stack.
 
 &nbsp;
 
