@@ -1,6 +1,6 @@
 &nbsp;
 
-In Airbender, there are no functions. Instead, you have a substitution mechanism that lets you replace the top of the stack with a combination of elements.
+In Airbender, there are no functions. Instead, you have a substitution mechanism that lets you replace the top of the yin stack with a combination of elements.
 
 When the special `$()()` structure is pushed on the stack, the interpreter will perform substitution.
 
