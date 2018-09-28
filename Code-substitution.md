@@ -58,4 +58,4 @@ ROT *( a b c -- b c a )* is `$(a b c)(b a c)`
 
 ***
 
-Next, [Built-in vocabulary](https://github.com/ThinkbotsAreFree/Airbender/wiki/Built-in-vocabulary).
+Next, [Text](https://github.com/ThinkbotsAreFree/Airbender/wiki/Text).
