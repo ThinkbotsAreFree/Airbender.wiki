@@ -12,4 +12,4 @@ There's also a special form for text: a structure with a double quote as head.
 
 `"(This is a text.) print`
 
-This lets you programmatically build text structures.
+It makes it easier to programmatically build text structures.
