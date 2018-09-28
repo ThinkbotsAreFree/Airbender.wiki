@@ -1,6 +1,6 @@
 ### Delimiters
 
-Unlike most (all?) programming languages, strings in Airbender are delimited bu square brackets, like this:
+Unlike most (all?) programming languages, strings in Airbender are delimited by square brackets, like this:
 
 `[This is a text.] print`
 
