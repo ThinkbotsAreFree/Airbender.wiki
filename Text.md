@@ -19,6 +19,8 @@ There's also a special form for text: a structure with a double quote as head.
 
 It makes it easier to programmatically build text structures.
 
+&nbsp;
+
 ***
 
 Next, [Built-in vocabulary](https://github.com/ThinkbotsAreFree/Airbender/wiki/Built-in-vocabulary).
